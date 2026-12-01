@@ -3,7 +3,7 @@
 /// Product Job Item.  Opened from the "PTE Product Job Item Sub" page via the
 /// "Colors / Materials" action or by drilling down on the Colors Front / Colors Back fields.
 /// </summary>
-page 75002 "PTE Product Job Item Colors"
+page 81202 "PTE Product Job Item Colors"
 {
     PageType = List;
     SourceTable = "PVS Product Materials";

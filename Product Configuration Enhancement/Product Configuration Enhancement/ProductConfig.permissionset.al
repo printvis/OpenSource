@@ -1,4 +1,4 @@
-permissionset 75000 ProductConfig
+permissionset 81200 ProductConfig
 {
     Assignable = true;
     Permissions = tabledata "PTE Product Job Item" = RIMD,

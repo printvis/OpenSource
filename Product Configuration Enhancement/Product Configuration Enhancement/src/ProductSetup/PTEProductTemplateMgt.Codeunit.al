@@ -1,4 +1,4 @@
-codeunit 75004 "PTE Product Template Mgt"
+codeunit 81204 "PTE Product Template Mgt"
 {
     trigger OnRun()
     begin
@@ -8,7 +8,9 @@ codeunit 75004 "PTE Product Template Mgt"
     /// When a product is validated on a PVS Job, apply the product header fields
     /// (Format Code / Colors), transfer the product user fields to the job, and sync
     /// all matching PVS Job Item records with the field values from the corresponding
-    /// PTE Product Job Item template lines.
+    /// PTE Product Job Item template lines, including their Colors/Materials lines
+    /// (PVS Product Materials), which are copied onto the Job Item's color entries
+    /// (PVS Job Item Color Entry).
     /// Matching is by Job Item No. Only primary lines (Entry No. = 1) are targeted.
     /// Extra existing PVS Job Items without a template match are left untouched.
     /// </summary>
@@ -65,6 +67,11 @@ codeunit 75004 "PTE Product Template Mgt"
 
         if (Product."Format Code" <> '') and (Job."Format Code" <> Product."Format Code") then begin
             Job.Validate("Format Code", Product."Format Code");
+            Changed := true;
+        end;
+
+        if (Product."Pages" <> 0) and (Job."Pages" <> Product."Pages") then begin
+            Job.Validate("Pages", Product."Pages");
             Changed := true;
         end;
 
@@ -233,6 +240,13 @@ codeunit 75004 "PTE Product Template Mgt"
             if Changed then
                 JobItem.Modify(false);
 
+            // --- Colors / Materials ---
+            // Sync the product's per-component ink/consumable lines (PVS Product Materials)
+            // onto the Job Item's color entries (PVS Job Item Color Entry). Matched by
+            // Item No. within the Job Item so re-applying the product updates existing
+            // lines instead of duplicating them.
+            SyncTemplateMaterialsToColorEntries(JobItem, CopyStr(Job."Product Code", 1, 20));
+
             // --- 19. List Of Units ---
             // Assigns the Controlling (Sheet) Unit and, through it, resolves the Cost
             // Center Configuration for the sheet. Must run BEFORE Finishing/Paper/Weight:
@@ -351,6 +365,115 @@ codeunit 75004 "PTE Product Template Mgt"
             JobItem.Validate(Width, FinalWidth);
             Changed := true;
         end;
+    end;
+
+    /// <summary>
+    /// Copies the PVS Product Materials lines defined for a Product Job Item template
+    /// line onto the corresponding PVS Job Item's color/material entries. Existing
+    /// entries are matched by Item No. within the Job Item so re-applying the product
+    /// updates values in place instead of creating duplicate lines.
+    /// </summary>
+    local procedure SyncTemplateMaterialsToColorEntries(JobItem: Record "PVS Job Item"; ProductCode: Code[20])
+    var
+        ProductMaterial: Record "PVS Product Materials";
+        ColorEntry: Record "PVS Job Item Color Entry";
+        NextLineNo: Integer;
+    begin
+        if (ProductCode = '') or (JobItem."Job Item No." = 0) then
+            exit;
+
+        ProductMaterial.SetRange("Product Code", ProductCode);
+        ProductMaterial.SetRange("Job Item No.", JobItem."Job Item No.");
+        if not ProductMaterial.FindSet() then
+            exit;
+
+        repeat
+            ColorEntry.SetRange(ID, JobItem.ID);
+            ColorEntry.SetRange(Job, JobItem.Job);
+            ColorEntry.SetRange(Version, JobItem.Version);
+            ColorEntry.SetRange("Job Item No.", JobItem."Job Item No.");
+            ColorEntry.SetRange("Entry No.", JobItem."Entry No.");
+            ColorEntry.SetRange("Item No.", ProductMaterial."Item No.");
+            if not ColorEntry.FindFirst() then begin
+                ColorEntry.SetRange("Item No.");
+                if ColorEntry.FindLast() then
+                    NextLineNo := ColorEntry."Line No."
+                else
+                    NextLineNo := 0;
+                NextLineNo += 1;
+
+                ColorEntry.Init();
+                ColorEntry.ID := JobItem.ID;
+                ColorEntry.Job := JobItem.Job;
+                ColorEntry.Version := JobItem.Version;
+                ColorEntry."Job Item No." := JobItem."Job Item No.";
+                ColorEntry."Entry No." := JobItem."Entry No.";
+                ColorEntry."Line No." := NextLineNo;
+                ColorEntry.Insert(true);
+            end;
+
+            ApplyProductMaterialToColorEntry(ProductMaterial, ColorEntry);
+        until ProductMaterial.Next() = 0;
+    end;
+
+    /// <summary>
+    /// Applies the field values from a PVS Product Materials template line to a PVS Job
+    /// Item Color Entry. Fields left blank on the template are not overwritten.
+    /// </summary>
+    local procedure ApplyProductMaterialToColorEntry(ProductMaterial: Record "PVS Product Materials"; var ColorEntry: Record "PVS Job Item Color Entry")
+    var
+        Changed: Boolean;
+        OptionOrdinal: Integer;
+    begin
+        if (ProductMaterial."Item No." <> '') and (ColorEntry."Item No." <> ProductMaterial."Item No.") then begin
+            ColorEntry.Validate("Item No.", ProductMaterial."Item No.");
+            Changed := true;
+        end;
+        if (ProductMaterial."Item Quality Code" <> '') and (ColorEntry."Item Quality Code" <> ProductMaterial."Item Quality Code") then begin
+            ColorEntry.Validate("Item Quality Code", ProductMaterial."Item Quality Code");
+            Changed := true;
+        end;
+        OptionOrdinal := ProductMaterial."F/B";
+        if (OptionOrdinal <> 0) and (ColorEntry."F/B" <> ProductMaterial."F/B") then begin
+            ColorEntry.Validate("F/B", ProductMaterial."F/B");
+            Changed := true;
+        end;
+        OptionOrdinal := ProductMaterial.Type;
+        if (OptionOrdinal <> 0) and (ColorEntry.Type <> ProductMaterial.Type) then begin
+            ColorEntry.Validate(Type, ProductMaterial.Type);
+            Changed := true;
+        end;
+        if (ProductMaterial.Text <> '') and (ColorEntry.Text <> ProductMaterial.Text) then begin
+            ColorEntry.Validate(Text, ProductMaterial.Text);
+            Changed := true;
+        end;
+        if (ProductMaterial."Text 2" <> '') and (ColorEntry."Text 2" <> ProductMaterial."Text 2") then begin
+            ColorEntry.Validate("Text 2", ProductMaterial."Text 2");
+            Changed := true;
+        end;
+        if (ProductMaterial."Coverage Pct." <> 0) and (ColorEntry."Coverage Pct." <> ProductMaterial."Coverage Pct.") then begin
+            ColorEntry.Validate("Coverage Pct.", ProductMaterial."Coverage Pct.");
+            Changed := true;
+        end;
+        if (ProductMaterial."Area Per Weight" <> 0) and (ColorEntry."Area Per Weight Unit" <> ProductMaterial."Area Per Weight") then begin
+            ColorEntry.Validate("Area Per Weight Unit", ProductMaterial."Area Per Weight");
+            Changed := true;
+        end;
+        if (ProductMaterial."No. Of Washups" <> 0) and (ColorEntry."No. Of Washups" <> ProductMaterial."No. Of Washups") then begin
+            ColorEntry.Validate("No. Of Washups", ProductMaterial."No. Of Washups");
+            Changed := true;
+        end;
+        if (ProductMaterial."Cliche No." <> '') and (ColorEntry."Cliche No." <> ProductMaterial."Cliche No.") then begin
+            ColorEntry.Validate("Cliche No.", ProductMaterial."Cliche No.");
+            Changed := true;
+        end;
+        if (ProductMaterial."Plate No." <> 0) and (ColorEntry."Plate No." <> ProductMaterial."Plate No.") then begin
+            ColorEntry.Validate("Plate No.", ProductMaterial."Plate No.");
+            Changed := true;
+        end;
+
+        if Changed then
+            ColorEntry.Modify(false);
     end;
 
     [IntegrationEvent(false, false)]

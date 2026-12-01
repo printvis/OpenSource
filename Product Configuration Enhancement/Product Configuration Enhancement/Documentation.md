@@ -83,6 +83,10 @@ PrintVis "Inks and Consumables" concept but scoped per component:
 New lines automatically inherit the Product Code and Job Item No. of the component you
 opened them from.
 
+When the product is applied to a Job, these lines are copied onto the matching Job
+Item's own color/material entries (existing entries are matched by Item No., so
+re-applying the product updates values in place instead of creating duplicates).
+
 ## User Fields on the Product Card
 
 Three new actions, **User Fields 1**, **User Fields 2**, and **User Fields 3**, are added
@@ -115,6 +119,9 @@ automatically, without any extra steps:
      made on the Job are preserved where the template doesn't specify a value.
    - Any extra Job Items on the Job that don't correspond to a template line are left
      untouched.
+   - The Colors/Materials lines set up on the Product Job Item are copied onto the Job
+     Item's own color/material entries, matched by Item No. so reapplying the product
+     updates existing lines instead of duplicating them.
 
 This means the recommended workflow is:
 

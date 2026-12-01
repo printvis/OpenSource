@@ -1,4 +1,4 @@
-table 75000 "PTE Product Job Item"
+table 81200 "PTE Product Job Item"
 {
     DataClassification = ToBeClassified;
 

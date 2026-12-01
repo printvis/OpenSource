@@ -1,8 +1,8 @@
-tableextension 75005 "PTE Product Materials Ext" extends "PVS Product Materials"
+tableextension 81205 "PTE Product Materials Ext" extends "PVS Product Materials"
 {
     fields
     {
-        field(75010; "Job Item No."; Integer)
+        field(81210; "Job Item No."; Integer)
         {
             Caption = 'Job Item No.';
             DataClassification = SystemMetadata;

@@ -1,7 +1,16 @@
-pageextension 75006 "PTE Product Card Ext" extends "PVS Product Card"
+pageextension 81206 "PTE Product Card Ext" extends "PVS Product Card"
 {
     layout
     {
+
+        addafter("Reel Length")
+        {
+            field("Pages"; Rec.Pages)
+            {
+                ApplicationArea = All;
+                Tooltip = 'The pages value that will be added to the job line.';
+            }
+        }
         // Hide the base "Inks and Consumables" product colors part; the Product Job Item
         // sub page below replaces it for job-item based colors/materials configuration.
         modify(InksAndConsumables)
