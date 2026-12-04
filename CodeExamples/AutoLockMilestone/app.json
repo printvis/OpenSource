@@ -1,0 +1,32 @@
+{
+  "id": "64f7cf29-03c1-4787-f7b4-ad3b8c657639",
+  "name": "PTE Autolock Milestones",
+  "publisher": "Open Source",
+  "version": "1.0.0.0",
+  "runtime": "10.0",
+  "target": "Cloud",
+  "application": "24.0.0.0",
+  "platform": "24.0.0.0",
+  "contextSensitiveHelpUrl": "https://github.com/printvis/OpenSource/tree/main/CodeExamples/AutoLockMilestone/",
+  "dependencies": [
+    {     
+      "id": "5452f323-059e-499a-9753-5d2c07eef904",
+      "name": "PrintVis",
+      "version": "24.0.0.0",
+      "publisher": "NovaVision Software A/S"
+    }
+  ],
+  "idRanges": [
+    {
+      "from": 80199,
+      "to": 80199
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "applyToDevExtension": true,
+    "includeSourceInSymbolFile": true
+  }
+
+}
