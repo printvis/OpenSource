@@ -82,9 +82,6 @@ page 80304 "PVS BS Send for Signature"
                         var
                             ReportPdfToken: JsonToken;
                         begin
-                            if not this.ReportSelection."PVS BS Sign. On Last Page" then
-                                exit;
-
                             if this.PDFArray.Get(0, ReportPdfToken) then
                                 CurrPage.PDFUtility.GetPageCount(ReportPdfToken.AsValue().AsText());
                         end;
@@ -92,6 +89,10 @@ page 80304 "PVS BS Send for Signature"
                         trigger PageCountReady(PageCount: Integer)
                         begin
                             this.ReportPageCount := PageCount;
+                            if this.PreviewRequested then begin
+                                this.PreviewRequested := false;
+                                this.DrawPreviewSignatureBox();
+                            end;
                         end;
 
                         trigger MergeComplete(MergedPdfContent: Text)
@@ -102,6 +103,7 @@ page 80304 "PVS BS Send for Signature"
                             this.FinalBlob.CreateOutStream(FinalOutStream);
                             Base64Convert.FromBase64(MergedPdfContent, FinalOutStream);
 
+                            CurrPage.PDFUtility.GetPageCount(MergedPdfContent);
                             this.ShowDocumentPreviewEnabled := true;
                             CurrPage.Update();
                         end;
@@ -503,6 +505,17 @@ page 80304 "PVS BS Send for Signature"
     local procedure ShowDocumentPreview()
     var
         Base64Convert: Codeunit "Base64 Convert";
+        DocumentInStream: InStream;
+    begin
+        // The page count is returned asynchronously, so the box is drawn in PageCountReady.
+        DocumentInStream := this.GetDocumentInStream();
+        this.PreviewRequested := true;
+        CurrPage.PDFUtility.GetPageCount(Base64Convert.ToBase64(DocumentInStream));
+    end;
+
+    local procedure DrawPreviewSignatureBox()
+    var
+        Base64Convert: Codeunit "Base64 Convert";
         SignatureService: Codeunit "PVS BS Signature Service";
         DocumentInStream: InStream;
         PageNumber, X, Y, Width, Height : Integer;
@@ -596,7 +609,8 @@ page 80304 "PVS BS Send for Signature"
         PDFArray: JsonArray;
         AddDeclineButton,
         AllowDelegate,
-        ArtworkFileStepVisible, BackEnabled, FinishEnabled, FinishStepVisible, NextEnabled, ShowDocumentPreviewEnabled, SignerStepVisible : Boolean;
+        ArtworkFileStepVisible, BackEnabled, FinishEnabled, FinishStepVisible, NextEnabled, SignerStepVisible : Boolean;
+        ShowDocumentPreviewEnabled, PreviewRequested : Boolean;
         DeclinedDocumentWorkflow, ExpiredDocumentWorkflow, PostSigningWorkflow, SentDocumentWorkflow : Code[20];
         EmailSubject, EmailBody : Text;
         Signers: Dictionary of [Text, Text];
