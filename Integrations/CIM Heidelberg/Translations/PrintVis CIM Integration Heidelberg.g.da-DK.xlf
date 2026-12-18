@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="da-DK" original="PrintVis CIM Integration Heidelberg">
+    <body>
+      <group id="body">
+        <trans-unit id="Report 3600761474 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Excel Export JDF Cost Center</source>
+          <target>PrintVis Excel Eksport JDF Omkostningssted</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imported from Excel </source>
+          <target state="translated">Indlæst fra Excel </target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - NamedType Text005</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Excel File</source>
+          <target>Indlæs Excel-fil</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exporting Data...\\</source>
+          <target>Eksporterer Data...\\</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - NamedType 1940672225" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Excel Column data!</source>
+          <target>Check Excel Kolonne data!</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - NamedType Text020</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - NamedType 3384974482" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must enter a Filename</source>
+          <target>Du skal angive et Filnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - NamedType Text029</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <target>Valgmuligheder</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 2545547641 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to</source>
+          <target>Eksporter til</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control Exportto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1720583115 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Cost Center Code Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCCodeColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1720583115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Center Code Column</source>
+          <target>Omkostningssted Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCCodeColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1197136811 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Cost Center ID Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCIDColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1197136811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Center ID Column</source>
+          <target>Omkostningssted ID Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCIDColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1046119589 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Cost Center Name Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCNameColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1046119589 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Center Name Column</source>
+          <target>Omkostningssteds Navn Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg CCNameColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1339746848 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1339746848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Beskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1177289692 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Start Row field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg StartRow - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 1177289692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Row</source>
+          <target>Start Linje</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg StartRow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 3986407148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to Excel</source>
+          <target>Udlæs til Excel</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control ExporttoExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 3470120893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Workbook File Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg FileName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 3470120893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Workbook File Name</source>
+          <target>Filnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg FileName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 823857454 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Worksheet Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg SheetName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3600761474 - Control 823857454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Worksheet Name</source>
+          <target>Ark navn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Costs - Control PTE Heidelberg SheetName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Excel Export JDF Employees</source>
+          <target>PrintVis Excel Eksport JDF Medarbejder</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must enter a file name.</source>
+          <target>Du skal angive et filnavn.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Excel File</source>
+          <target>Indlæs Excel-fil</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exporting Data...\\</source>
+          <target>Eksporterer Data...\\</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - NamedType 1940672225" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check Excel Column data!</source>
+          <target>Check Excel Kolonne data!</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - NamedType Text020</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <target>Valgmuligheder</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2545547641 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to</source>
+          <target>Eksporter til</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control Exportto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1339746848 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1339746848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Beskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2802626007 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Employee Code Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg EmplCodeColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2802626007 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Employee Code Column</source>
+          <target>Medarbejder Kode Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg EmplCodeColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1480201003 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Employee FirstName Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg FirstNameColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1480201003 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Employee FirstName Column</source>
+          <target>Medarbejder Fornavn Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg FirstNameColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2535462843 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Employee LastName Column field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg LastNameColumn - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 2535462843 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Employee LastName Column</source>
+          <target>Medarbejder Efternavn Kolonne</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg LastNameColumn - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1177289692 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Start Row field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg StartRow - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 1177289692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Row</source>
+          <target>Start Linje</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg StartRow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 3986407148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export to Excel</source>
+          <target>Udlæs til Excel</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control ExporttoExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 3470120893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Workbook File Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg FileName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 3470120893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Workbook File Name</source>
+          <target>Filnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg FileName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 823857454 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Worksheet Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg SheetName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 1107104800 - Control 823857454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Worksheet Name</source>
+          <target>Ark navn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Export Empl. - Control PTE Heidelberg SheetName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Excel Import of JDF Workcodes [Operation Codes]</source>
+          <target>PrintVis Excel Import af JDF Arbejdskoder [Operationer]</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>You must enter a File name</source>
+          <target>Du skal angive et Filnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - NamedType 1370456556" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imported from Excel </source>
+          <target state="translated">Indlæst fra Excel </target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - NamedType Text005</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Excel File</source>
+          <target>Indlæs Excel-fil</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Analyzing Data...\\</source>
+          <target>Data analyseres...\\</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <target>Valgmuligheder</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 1215118197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import from</source>
+          <target>Import fra</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control Importfrom - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 3470120893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Workbook File Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg FileName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 3470120893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Workbook File Name</source>
+          <target>Filnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg FileName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 823857454 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Worksheet Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg SheetName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 823857454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Worksheet Name</source>
+          <target>Ark navn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg SheetName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 4291331578 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import to</source>
+          <target>Import til</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control Importto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 1339746848 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 1339746848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Beskrivelse</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 2750811560 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Option field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg ImportOption - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 2750811560 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Option</source>
+          <target>Indstilling</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg ImportOption - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 2750811560 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Replace entries, Add entries</source>
+          <target state="translated">Erstat poster,Tilføj poster</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg ImportOption - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 3741260564 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Budget Name field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg ToGLBudgetName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 3707619293 - Control 3741260564 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Budget Name</source>
+          <target>Budgetnavn</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Report PTE Heidelberg Import Workcode - Control PTE Heidelberg ToGLBudgetName - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

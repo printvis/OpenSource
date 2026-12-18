@@ -1,0 +1,22 @@
+{
+  "id": "a0912ca4-93f1-4c24-b952-d6c9656446b1",
+  "name": "PrintVis CIM Upgrade",
+  "publisher": "PrintVis A/S",
+  "version": "1.0.0.0",
+  "brief": "Stages PrintVis CIM data for migration.",
+  "description": "Copies PrintVis CIM table and table-extension data into this app using RecordRef, without a compile-time dependency on PrintVis CIM. Restore mappings for the additional staged data are not yet implemented.",
+  "dependencies": [],
+  "screenshots": [],
+  "application": "24.0.0.0",
+  "platform": "24.0.0.0",
+  "idRanges": [
+    {
+      "from": 80660,
+      "to": 80689
+    }
+  ],
+  "contextSensitiveHelpUrl": "https://learn.printvis.com/",
+  "resourceExposurePolicy": {"allowDebugging": true, "allowDownloadingSource": false, "includeSourceInSymbolFile": true},
+  "runtime": "13.0",
+  "target": "Cloud"
+}

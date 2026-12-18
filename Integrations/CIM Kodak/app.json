@@ -1,0 +1,47 @@
+{
+  "id": "86cd7522-1283-4f46-9f68-929b25e32a07",
+  "name": "PrintVis CIM Integration Kodak",
+  "publisher": "PrintVis A/S",
+  "version": "1.0.0.0",
+  "brief": "PrintVis CIM Kodak Integration",
+  "description": "PrintVis CIM Kodak Integration",
+  "privacyStatement": "http://www.printvis.com",
+  "EULA": "http://www.printvis.com",
+  "help": "https://support.printvis.com/",
+  "url": "http://www.printvis.com",
+  "dependencies": [
+    {
+      "id": "14c66b9c-4ebe-4f20-a46f-b3a31c219d2c",
+      "name": "PrintVis CIM",
+      "publisher": "PrintVis A/S",
+      "version": "29.1.0.0"
+    },
+    {
+      "id": "A1775E0B-AE52-43ED-9EB9-8E23A6214831",
+      "name": "PrintVis System Library",
+      "publisher": "PrintVis A/S",
+      "version": "29.1.0.0"
+    },
+    {
+      "id": "5452f323-059e-499a-9753-5d2c07eef904",
+      "name": "PrintVis",
+      "publisher": "PrintVis A/S",
+      "version": "29.1.0.0"
+    }
+  ],
+  "screenshots": [],
+  "application": "28.0.0.0",
+  "platform": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 80600,
+      "to": 80609
+    }
+  ],
+  "contextSensitiveHelpUrl": "https://learn.printvis.com/",
+  "resourceExposurePolicy": {"allowDebugging": true, "allowDownloadingSource": false, "includeSourceInSymbolFile": true},
+  "runtime": "17.0",
+  "target": "Cloud",
+  "features": ["TranslationFile"],
+  "supportedLocales": ["en-US", "da-DK", "de-DE"]
+}

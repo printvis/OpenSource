@@ -1,0 +1,1011 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="de-AT" original="PrintVis CIM Integration Esko">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3207045373 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Esko Manufacturing</source>
+          <target>Esko-Fertigung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2206034298 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Artios Board Code</source>
+          <target>Artios Tafel Kode</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Artios Board Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 3618600754 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Artios Die Press</source>
+          <target>Artios Stanz Presse</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Artios Die Press - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 81331457 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Artios Printing Press</source>
+          <target>Artios Druck Presse</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Artios Printing Press - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2921921775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 756557119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grain Direction</source>
+          <target>Laufrichtung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Grain Direction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 756557119 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vertical,Horizontal</source>
+          <target>Vertikal,Horizontal</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Grain Direction - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 454692062 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imposition Picture</source>
+          <target>Imposition Bild</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Imposition Picture - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 100699892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mfg File Name</source>
+          <target>Mfg Datei Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Mfg. File Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 3845201270 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mfg File Path</source>
+          <target>Mfg Datei Pfad</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Mfg. File Path - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 4199660355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Manufacturing No.</source>
+          <target>Fertigungs Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Mfg. Sheet No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2589793745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Paper Item No.</source>
+          <target>Bedruckstoff Artikel-Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Paper Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2341169879 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plate Item No.</source>
+          <target>Platten Artikel Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Plate Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 3913772645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plate Length</source>
+          <target>Platte Höhe</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Plate Length - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2671388115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plate Width</source>
+          <target>Platte Breite</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Plate Width - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 1162710909 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Board No.</source>
+          <target>PrintVis Platten Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko PrintVis Board No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 3843772156 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sheet Length</source>
+          <target>Bogen Höhe</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Sheet Length - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3207045373 - Field 2710274774 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sheet Width</source>
+          <target>Bogen Breite</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Manufacturing - Field PTE Esko Sheet Width - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Esko Setup</source>
+          <target>Esko Einstellungen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 2064897828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Server Port</source>
+          <target>Server Port</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Connect Port - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3074007512 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Server Name</source>
+          <target>Server Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Connect Server - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1046879719 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Container Share Name</source>
+          <target>Container-Freigabenamen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Container Share - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 131151086 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Server Domain</source>
+          <target>Server Domain</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Server Domain - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 55946855 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Server Password</source>
+          <target>Server Passwort</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Server Password - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3465448256 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Server Username</source>
+          <target>Server Benutzer Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko AE Server User Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 875591 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allow Manufacturings without Job Info</source>
+          <target>Erlaubt Herstellung ohne Job Informationen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Allow Mfg Without Job - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1884539744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification ARD Folder Name</source>
+          <target>Modell ARD Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD ARD Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1971740138 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification Base Folder Name</source>
+          <target>Modell Basis Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD Base Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3503933797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification Error Folder Name</source>
+          <target>Modell Fehler Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD Error Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3092836736 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification Intermediate Folder Name</source>
+          <target>Modell Mittelstufen Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD Interm. Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 4162205626 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification JPG Folder Name</source>
+          <target>Modell JPG Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD JPG Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 492158575 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification Notification Folder Name</source>
+          <target>Modell Benachrichtigung Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD Notific. Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 767813368 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification Output Folder Name</source>
+          <target>Modell Ausgabe Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD Output Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1445600195 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CAD Specification PDF Folder Name</source>
+          <target>Modell PDF Ordner Name</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko CAD PDF Folder - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 88700744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Communication Component Active</source>
+          <target>Kommunikation-Komponente aktiv</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Comm Component Active - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3913817520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Debug Mode Enabled</source>
+          <target>Debug-Modus aktiviert</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Debug Mode Enabled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1317310102 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Default Substrate Queue</source>
+          <target>Standard Träger Warteschlange</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Def. Substrate Queue - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1831364797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imposition File Mask</source>
+          <target>Imposition Datei Maske</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Incoming Imp. Mask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3211975613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Structural Design File Mask</source>
+          <target>Struktur Design Datei MAske</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Incoming Design Mask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 860653404 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Integration Activated</source>
+          <target>Integration aktiviert</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Integration Activated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1624614656 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KEY</source>
+          <target>Schlüssel</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko KEY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1602165243 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Series CAD Specification</source>
+          <target>Nr. Serie Modell</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko No. Series CAD Specs. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 2990231230 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Series Manufacturing</source>
+          <target>Nr. Serie Fertigung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko No. Series Mfg. Sheet - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 2235875165 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing Endpoint</source>
+          <target>Verarbeitungs Endpunkt</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Processing Endpoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 3004136489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request 3D PDF</source>
+          <target>Anfrage 3D PDF</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Request 3D PDF - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 709050528 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Request 3D Previews</source>
+          <target>Anfrage 3D Vorschau</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Request 3D Previews - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1755645237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RunList Folder Path (UNC)</source>
+          <target>RunList Ordner-Pfad (UNC)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Run List Folder Path - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 1837155054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Service-tier Debug Path</source>
+          <target>Service-tier Debug Path</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Service Debug Path - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2109339848 - Field 396301489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Synchronization Endpoint</source>
+          <target>Synchronisierung Endpunkt</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE Esko Setup - Field PTE Esko Sync Endpoint - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2079816124 - Method 2689814490 - NamedType 4214926420" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Esko BackStage Ticket Name: %1</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE Esko JDF Management - Method Esko_Build_BackStageTask - NamedType Text014</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Esko Manufacturing</source>
+          <target>Esko-Fertigung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3609637792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ArtiosCAD Info</source>
+          <target>ArtiosCAD Info</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control ArtiosInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 93014962 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the die cutter (or die press) as it appears and is understood in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko ArtiosDiePress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 1276848857 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies printing press code as it appears and is understod in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko ArtiosPrintingPress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3709971288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Board Information</source>
+          <target>Platten Information</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control BoardInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2631455850 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the board code which is in used in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko ArtiosBoardCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2868941207 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the grain direction on the board which this manufacture is using. It can be either Vertical or Horizontal, seen from the input side of the machine.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko GrainDirection - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3295602563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item number which the board has in PrintVis.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko PaperItemNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 545632655 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This shows the PrintVis board code from the PrintVis item card, which is a match to the ArtiosCAD board number.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko PrintVisBoardNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2173385693 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dimensions</source>
+          <target>Dimensionen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control Dimensions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3130369101 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies, from a filtered list of items, which plate item number is used in the manufacturing file and in the PrintVis estimation.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko PlateItemNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3550028629 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the length of the chosen plate.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko PlateLength - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 83301091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the width of the chosen plate.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko PlateWidth - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 1427242180 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sheet length in millimeters.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko SheetLength - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2113134638 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sheet width in millimeters.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko SheetWidth - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target>Allgemein</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 2921921775 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The description for this manufacturing file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 4177591114 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the manufacturing file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko MfgFileName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 4098519672 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the pathwhere the manufacturing file will be placed.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko MfgFilePath - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3478930945 - Control 3803509435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Manufacturing No. which is a common number in PrintVis and Esko ArtiosCAD</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Card - Control PTE Esko MfgSheetNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Esko Manufacturing List</source>
+          <target>PrintVis Esko-Fertigungs Liste</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Property 3863440606" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Esko Manufacturing List</source>
+          <target>Esko-Fertigungs Liste</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Property AdditionalSearchTerms</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 2631455850 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the board code which is in used in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko ArtiosBoardCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 93014962 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the die cutter (or die press) as it appears and is understood in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko ArtiosDiePress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 1276848857 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies printing press code as it appears and is understod in ArtiosCAD.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko ArtiosPrintingPress - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 2921921775 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The description for this manufacturing file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 4177591114 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the manufacturing file.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko MfgFileName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 4098519672 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the pathwhere the manufacturing file will be placed.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko MfgFilePath - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 3803509435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Manufacturing No. which is a common number in PrintVis and Esko ArtiosCAD</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko MfgSheetNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 3295602563 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item number which the board has in PrintVis.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko PaperItemNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 3130369101 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies, from a filtered list of items, which plate item number is used in the manufacturing file and in the PrintVis estimation.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko PlateItemNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 3550028629 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the length of the chosen plate.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko PlateLength - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 83301091 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the width of the chosen plate.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko PlateWidth - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 545632655 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This shows the PrintVis board code from the PrintVis item card, which is a match to the ArtiosCAD board number.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko PrintVisBoardNo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 1427242180 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sheet length in millimeters.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko SheetLength - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2264204691 - Control 2113134638 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sheet width in millimeters.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing List - Control PTE Esko SheetWidth - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2799132699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Image</source>
+          <target>Image</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Manufacturing Preview - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PrintVis Esko Setup</source>
+          <target>PrintVis Esko Einstellungen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1568970809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automation Engine Connect</source>
+          <target>Automation Engine Verbindung</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control Automation Engine Connect - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3245962292 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEConnectPort - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3638014984 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEConnectServer - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2996154726 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEServerDomain - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3747800303 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEServerPassword - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1380156680 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEServerUserName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1036160597 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko ProcessingEndpoint - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3247101961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko SyncEndpoint - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2305761424 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Debug Settings</source>
+          <target>Debug Einstellungen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control Debug Settings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2144046488 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko DebugModeEnabled - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3719523780 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko ServiceTierDebugPath - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 196089143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Folders</source>
+          <target>Ordner</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control Folders - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1068560774 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AEContainerShareName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1700489322 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADSpecARDFolderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2411070616 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADSpecBaseFolderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 4090156965 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADErrorFolder - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2263852046 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADIntermFolder - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 44789504 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADSpecJPGFolderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1993163373 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADNotificFolder - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3883546720 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADOutputFolder - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1657987141 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CADSpecPDFFolderName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1423569133 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko RunListFolderPath - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3396891869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Incoming File Name Conventions</source>
+          <target>Eingehende Dateinamenskonventionen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control IncomingFiles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1212182543 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko AllowMfgWithoutJob - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1638664943 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko IncomingImpMask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1398098125 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko IncomingDesignMask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2782249122 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Integration</source>
+          <target>Integration</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control Integration - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 117523296 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Communication Component Active field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko CommComponentActive - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 21788092 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko IntegrationActivated - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2295453870 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Series</source>
+          <target>Nummernserie</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control NoSeries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 1505991979 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. Series CAD Specification field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko NoSeriesCADSpecs - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 143924478 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. Series Manufacturing field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko NoSeriesMfgSheet - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 698539839 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Settings</source>
+          <target>Einstellungen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control Settings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 193192668 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko DefaultSubstrateQueue - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 3761526417 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko Request3DPDF - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2109339848 - Control 2122309048 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Text Code Bottom relates to the "Code" field in table "Text Code".The Text Code Bottom can be selected from the Text Code table.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE Esko Setup - Control PTE Esko Request3DPreviews - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 907433389 - Field 4199660355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1598301591">
+          <source>Manufacturing No.</source>
+          <target>Fertigungs Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Job Sheet - Field PTE Esko Mfg. Sheet No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 907433389 - Field 4199660355 - Method 2126772001 - NamedType 3779895200" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 2966891446">
+          <source>CAD Sheet Size is larger then the currently selected Paper Item. Please first change / remove the Paper Item</source>
+          <target>CAD Bogen Größe ist größer als das gewählte Papier. Bitte zuerst das Papier wechseln / entfernen</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Job Sheet - Field PTE Esko Mfg. Sheet No. - Method OnValidate - NamedType Text003Lbl</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1219585635 - Field 365988463 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3123822607">
+          <source>Esko Ink Set</source>
+          <target>Farbbelegung für ESKO</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Cost Center Config - Field PTE Esko Ink Set - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1219585635 - Field 2047585745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3123822607">
+          <source>Esko Press Brand</source>
+          <target>Marke Druckmaschine für ESKO Labels</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Cost Center Config - Field PTE Esko Press Brand - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1219585635 - Field 1894940203 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3123822607">
+          <source>Esko Print Process</source>
+          <target state="translated">Esko Druck-Prozess</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Cost Center Config - Field PTE Esko Print Process - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 912924161 - Field 1196902724 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1585386579">
+          <source>Esko ProductType</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Product Group - Field PTE Esko ProductType - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 912924161 - Field 1196902724 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1585386579">
+          <source> ,Label,Folding Carton</source>
+          <target state="translated"> ,Etiketten,Folding Carton</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE Esko Product Group - Field PTE Esko ProductType - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 3098773014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 2527413497 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMY</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMY - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 1541899928 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYK</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 167255309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKG</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 3655616965 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKO</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 3802898408 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKOG</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKOG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 1543736150 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKOGV</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKOGV - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 483445775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKOV</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKOV - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 3486707942 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKV</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKV - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 365988463 - EnumValue 1701900703 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CMYKVG</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Ink Set - EnumValue CMYKVG - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 3098773014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 3287762786 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Domino</source>
+          <target>Domino</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Domino - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 3025594184 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Durst</source>
+          <target>Durst</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Durst - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 3307696809 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Epson</source>
+          <target>Epson</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Epson - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 2612790229 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Heidelberg</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Heidelberg - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 1629612172 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>HP</source>
+          <target>HP</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue HP - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 3642386276 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>KBA König &amp; Bauer</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue KBA - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 4154121119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Komori</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Komori - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2047585745 - EnumValue 4121109562 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Xeikon</source>
+          <target>Xeikon</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Press Brand - EnumValue Xeikon - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1894940203 - EnumValue 3098773014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Print Process - EnumValue Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1894940203 - EnumValue 3343348814 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>digital</source>
+          <target state="translated">Digital</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Print Process - EnumValue Digital - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1894940203 - EnumValue 2558763876 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>flexo</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Print Process - EnumValue Flexo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1894940203 - EnumValue 3297476303 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>offset</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Print Process - EnumValue Offset - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 3098773014 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue Blank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 1559122952 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>1UpWorkflow_Back_FC</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FC1UpWorkflow_Back_FC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 3263456010 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>1UpWorkflow_Front_FC</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FC1UpWorkflow_Front_FC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 969006125 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductCADUpload</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FCProductCADUpload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 1253779240 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductPDFBackUpload</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FCProductPDFBackUpload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 1195576482 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductPDFFrontUpload</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FCProductPDFFrontUpload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 4170726003 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductStatusBack</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FCProductStatusBack - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 3959508477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductStatusFront</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue FCProductStatusFront - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 2476832691 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>1UpWorkflow</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue Label1UpWorkflow - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 1082201248 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductPDFUpload</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue LabelProductPDFUpload - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 2919094355 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>ProductStatus</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue LabelProductStatus - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3794505690 - EnumValue 472314361 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RemoveJob</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum PTE Esko Task Type - EnumValue LabelRemoveJob - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4238471909 - NamedType 3871415611" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot migrate Esko data to %1 because the destination already contains data.</source>
+          <target state="needs-translation"></target>
+          <note from="Developer" annotates="general" priority="2">%1 = destination table caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE Esko Upgrade - NamedType DestinationNotEmptyErr</note>
+        </trans-unit>
+    </group>
+    </body>
+  </file>
+</xliff>
