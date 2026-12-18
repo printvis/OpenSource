@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="de-DE" original="PrintVis CIM Integration DCM">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3757078715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DCM Input Mask</source>
+          <target>DCM Eingabe Maske</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Method 1875456498 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Illegal value: %1. Valid values are 0 and 1.</source>
+          <target>illegaler Wert: %1. Kann nur 0 oder 1 sein.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Method DecodeInputMask - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 3989181658 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Center Code</source>
+          <target>Kostenstelle PV</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Cost Centre Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 353887188 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created By</source>
+          <target>Errichtet von</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Created By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 2193938449 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created Date</source>
+          <target>Anlege Datum</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Created Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 2755438882 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created Time</source>
+          <target>Anlege Zeit</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Created Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1950857946 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Device Code</source>
+          <target>Geräte Code</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Device Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 943917913 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Device Status</source>
+          <target>Gerätestatus</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Device Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 943917913 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Idle,Running</source>
+          <target>Leerlauf,läuft</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Device Status - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1935002108 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target>Eintrag Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 694514797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Include Counter</source>
+          <target state="translated">Zählerdaten importieren</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Include Counter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 3757078715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Input Mask</source>
+          <target state="translated">Eingabe-Maske</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Input Mask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1499992691 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Input Mask (Human Readable)</source>
+          <target state="translated">Eingabe-Maske (lesbar)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Input Mask (User) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 2229411155 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modified By</source>
+          <target>Geändert von</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Modified By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 664693218 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modified Date</source>
+          <target>Geändert Datum</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Modified Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1550326241 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modified Time</source>
+          <target>Geändert Zeit</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Modified Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1825996379 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Priority</source>
+          <target>Priorität</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Priority - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3757078715 - Field 1742059169 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Work Code</source>
+          <target>Arbeits Code</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Input Mask - Field PTE DCM Work Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2941636024 - Field 429074895 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CIM Controll Code</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Moxa Entry - Field PTE DCM CIM Controller Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2941636024 - Field 1935002108 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <target>Eintrag Nr.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Moxa Entry - Field PTE DCM Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4206025912 - Field 288863058 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Center Code</source>
+          <target>Kostenstelle PV</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table PTE DCM Moxa Status - Field PTE DCM Cost Center Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unable to read from DCM, or bad response from DCM. Controller: %1</source>
+          <target>Nicht möglich vom DCM zu lesen, oder schlechte Verbindung zum DCM. Kontroller: %1</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 1664139952" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checking devices: #1##########################</source>
+          <target>Prüfe Objekte: #1##########################</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text010</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 3031896719" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The device %1 has an unknown controller %2</source>
+          <target>Das Gerät %1 hat einen unbekannten Kontroller %2</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text101</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 650019274" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The controller %1 is not setup as "Digital Input"</source>
+          <target>Der Kontroller %1 hat kein Setup als "Digitaler Input"</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text102</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 12322657" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Controller %1 has no URL</source>
+          <target>Der Kontroller %1 hat keine URL</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text103</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 1925412508" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Counter Channel on device %1. Value out of range (0-15)</source>
+          <target>Zähler Kanal auf Gerät %1. Wert außerhalb des Bereiches (0-15)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text104</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 1287715891" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Switches - From Channel with value %1 is out of range (0-15)</source>
+          <target state="translated">Schalter - "Kanal von" mit Wert %1 ist außerhalb des erlaubten Bereiches (0-15)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text105</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 3200805742" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Switches - To Channel with value %1 is out of range (0-15)</source>
+          <target state="translated">Schalter - "Kanal bis" mit Wert %1 ist außerhalb des erlaubten Bereiches (0-15)</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text106</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 2563109125" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Switches - From Channel has to be before To Channel. Device %1.</source>
+          <target state="translated">Schalter - "Kanal von" muss vor "Kanal bis" sein. Gerät %1</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text107</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 181231680" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mask Setup Missing</source>
+          <target>Masken Setup fehlt</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text108</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 3838502359" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mask length mismatch. No of Channels according to setup: %1. Mask length: %2</source>
+          <target>Masken Länge Konflikt. Anzahl der Kanäle nach Setup: %1. Masken Länge: %2</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text109</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 811748580 - NamedType 4030757680" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bad Port Identification: %1 Should be '502' for MOXA E1210 </source>
+          <target state="translated">Schlechte Port Identifizierung: %1 sollte '502' für MOXA E1210 sein</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Management - NamedType Text111</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CIM Input Mask</source>
+          <target>CIM Eingabe Maske</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 3618475394 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cost Centre Code relates to the "Code" field in table "Cost Centre".The Cost Centre Code can be selected from the Cost Centre table.Select the Cost Centre this mask should relate to.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM CostCentreCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 3003308554 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Device Code relates to the "Code" field in table "Device".The Device Code can be selected from the Device table.Select the Device that this mask should belong to.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM DeviceCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 2601460841 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Device Status field</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM DeviceStatus - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 1854378909 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Used to indicate if you want the counter value to be written on the Workflow Partner Response entry. If checked the counter value from the DCM will be transferred to the Workflow Partner Response  entry.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM IncludeCounter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 743375515 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Any combination of "0" and "1". 0 meaning OFF, and 1 meaning ON. Example: 001. The example is 3 digits, indicating that 3 switches are used. So, if the fist switch is 0, the second is 0 and the third is 1, then this entry's workcode should apply.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM InputMask - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 2457886788 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Optional field. For easy reading feel free to enter the mask separated by dots, spaces etc. Example: 1.0.1. The system will then decode your keyed in value to 101 for you, and place it in the real "Input Mask" field.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM InputMaskUser - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 1825996379 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Used to indicate if you want the counter value to be written on the Workflow Partner Response entry. If checked the counter value from the DCM will be transferred to the Workflow Partner Response  entry.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM Priority - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2006532411 - Control 3298564281 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Work Code relates to the "Code" field in table "Work Code".The Work Code can be selected from the Work Code table.Enter the work code that should apply to this combination of Device Code, Cost Center and Input Mask.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Device Input Mask - Control PTE DCM WorkCode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1744099764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DCM Moxa Entries List</source>
+          <target state="translated">DCM/Moxa-Einträge</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Moxa Entries List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4206025912 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DCM Moxa Status</source>
+          <target state="translated">DCM/Moxa-Status</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTE DCM Moxa Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3763688917 - NamedType 3871415611" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot migrate DCM data from table %1 to table %2 because the destination table already contains data.</source>
+          <target state="needs-translation"></target>
+          <note from="Developer" annotates="general" priority="2">%1 = source table ID, %2 = destination table ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE DCM Upgrade - NamedType DestinationNotEmptyErr</note>
+        </trans-unit>
+    </group>
+    </body>
+  </file>
+</xliff>

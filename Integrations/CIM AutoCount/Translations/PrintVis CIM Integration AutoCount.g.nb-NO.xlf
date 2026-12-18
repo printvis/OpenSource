@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="nb-NO" original="PrintVis CIM Integration AutoCount">
+    <body>
+      <group id="body">
+        <trans-unit id="PageExtension 4190845806 - Control 147571077 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1447341442">
+          <source>AutoCount Info</source>
+          <target state="translated">AutoCount Info</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Controller Page - Control PTE AutoCount Info - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4190845806 - Control 2477388201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1447341442">
+          <source>This field can point to a custom jobticket used for this controller if nothing is filled in, the standard jobticket will be used.This value is used within the comment url JDF node which is supported from some vendor systems.When clicking on a link the system will create a new jobticket on the fly and publish it through a temp web page.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Controller Page - Control PTE AutoCount Plant ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 314862674 - Control 3035740255 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3935662878">
+          <source>AutoCount</source>
+          <target state="translated">AutoCount</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Device Page - Control PTE AutoCount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 314862674 - Control 1145630076 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3935662878">
+          <source>To enable the usage of switches, and thus creating "Partner Workflow Responses", tick this box. To disable the usage of switches, untick this box.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Device Page - Control PTE AutoCount ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 314862674 - Control 2477388201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3935662878">
+          <source>To enable the usage of switches, and thus creating "Partner Workflow Responses", tick this box. To disable the usage of switches, untick this box.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Device Page - Control PTE AutoCount Plant ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 314862674 - Control 3911558028 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3935662878">
+          <source>To enable the usage of switches, and thus creating "Partner Workflow Responses", tick this box. To disable the usage of switches, untick this box.</source>
+          <target state="needs-translation"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension PTE AutoCount Device Page - Control PTE AutoCount Use Machine Cntr - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2000381740 - Field 2477388201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1447341442">
+          <source>AutoCount Plant ID</source>
+          <target state="translated">AutoCount Plante-ID</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE AutoCount Controller Ext - Field PTE AutoCount Plant ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 717019040 - Field 1145630076 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3935662878">
+          <source>AutoCount ID</source>
+          <target state="translated">AutoCount ID</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE AutoCount Device Ext - Field PTE AutoCount ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 717019040 - Field 2477388201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3935662878">
+          <source>AutoCount Plant ID</source>
+          <target state="translated">AutoCount Plant ID</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE AutoCount Device Ext - Field PTE AutoCount Plant ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 717019040 - Field 3911558028 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3935662878">
+          <source>Use AutoCount as Machine Counter</source>
+          <target state="translated">Benytt AutoCount som Maskin Counter</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTE AutoCount Device Ext - Field PTE AutoCount Use Machine Cntr - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 60170527 - NamedType 3871415611" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cannot migrate AutoCount data to %1 because the destination fields already contain data.</source>
+          <target state="needs-translation"></target>
+          <note from="Developer" annotates="general" priority="2">%1 = destination table caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit PTE AutoCount Upgrade - NamedType DestinationNotEmptyErr</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
