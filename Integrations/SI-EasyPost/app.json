@@ -1,0 +1,39 @@
+{
+  "id": "9651d846-c08a-4191-9200-53a9ab1b19bd",
+  "name": "PrintVis EasyPost Integration",
+  "publisher": "PrintVis A/S",
+  "version": "1.0.0.2",
+  "brief": "Connects PrintVis shipments to EasyPost.",
+  "description": "Creates EasyPost shipments from PrintVis job shipments. Gets rates, buys shipments, prints labels and verifies addresses.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "./Logo/PV_logo_240x240px.png",
+  "dependencies": [
+    {
+      "id": "5452f323-059e-499a-9753-5d2c07eef904",
+      "name": "PrintVis",
+      "publisher": "PrintVis A/S",
+      "version": "29.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "runtime": "17.1",
+  "idRanges": [
+    {
+      "from": 80510,
+      "to": 80529
+    }
+  ],
+  "features": [
+    "NoImplicitWith"
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  }
+}
