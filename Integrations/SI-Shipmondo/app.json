@@ -1,0 +1,39 @@
+{
+  "id": "d6d03ce3-31b1-4f72-87f1-03d594a40746",
+  "name": "PrintVis Shipping Integration - Shipmondo",
+  "publisher": "PrintVis A/S",
+  "version": "1.0.0.2",
+  "brief": "Connects PrintVis shipments to Shipmondo.",
+  "description": "Creates Shipmondo shipments from PrintVis job shipments. Gets quotes, prints labels, finds pickup points and sends print jobs.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "./Logo/PV_logo_240x240px.png",
+  "dependencies": [
+    {
+      "id": "5452f323-059e-499a-9753-5d2c07eef904",
+      "name": "PrintVis",
+      "publisher": "NovaVision Software A/S",
+      "version": "29.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 80550,
+      "to": 80559
+    }
+  ],
+  "features": [
+    "NoImplicitWith"
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0"
+}
