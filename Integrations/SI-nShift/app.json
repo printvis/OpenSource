@@ -1,0 +1,39 @@
+{
+  "id": "bda15b7d-0b49-474e-80c6-fb30ee2bfd6c",
+  "name": "PrintVis Shipping Integration - nShift",
+  "publisher": "PrintVis A/S",
+  "version": "1.0.0.2",
+  "brief": "Connects PrintVis shipments to nShift Ship and nShift Delivery.",
+  "description": "Creates nShift shipments from PrintVis job shipments and gets labels. Supports nShift Ship and nShift Delivery, each with its own setup.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "./Logo/PV_logo_240x240px.png",
+  "dependencies": [
+    {
+      "id": "5452f323-059e-499a-9753-5d2c07eef904",
+      "name": "PrintVis",
+      "publisher": "NovaVision Software A/S",
+      "version": "29.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "29.0.0.0",
+  "idRanges": [
+    {
+      "from": 80530,
+      "to": 80549
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
